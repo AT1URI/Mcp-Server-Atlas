@@ -7,4 +7,6 @@ from atlas_endpoint_contract import AtlasEndpointContract
 def test_atlas_endpoint_contract():
     c = AtlasEndpointContract(["GET", "POST"])
     assert c.validate("get") is True
+    assert c.validate("post") is True
     assert c.validate("DELETE") is False
+    assert c.validate("") is False
