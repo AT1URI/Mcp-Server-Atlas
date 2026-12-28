@@ -166,6 +166,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Vicem](https://github.com/RAKKUNN/vicem)                                                                                                        | Context baton, 0-100% salience compaction, and lossless AST rehydration          | JavaScript        |
 | [Vulnify](https://github.com/vulnify/vulnify-mcp)                                                                                                | Runtime authorization for AI agent actions: ALLOW, REVIEW or BLOCK               | TypeScript        |
 | [XcodeBuildMCP](https://github.com/getsentry/MobileBuildMCP)                                                                                     | Build, run and debug Xcode iOS and macOS projects from an agent                  | TypeScript        |
+| [Zipline MCP](https://zipline.fast/docs/mcp)                                                                                                     | Official Zipline runners for GitHub Actions: runs, job logs, reruns and costs    | Remote            |
 
 ### Cloud & Infrastructure
 
